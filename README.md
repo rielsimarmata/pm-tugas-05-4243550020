@@ -6,8 +6,9 @@
 - Kelas: PSIK 24C
 
 ## Tangkapan layar
-![Mode terang](screenshots/mode-terang.png)
-![Mode gelap](screenshots/mode-gelap.png)
+<img width="720" height="1600" alt="screenshoot (2)" src="https://github.com/user-attachments/assets/067a8901-1e07-42cd-b643-51191cec729d" />
+<img width="720" height="1600" alt="screenshoot (1)" src="https://github.com/user-attachments/assets/b74aeac4-71bf-4c01-ae48-c00393d007ef" />
+
 
 ## Diagram widget tree
 ```text
